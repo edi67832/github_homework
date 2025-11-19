@@ -7,6 +7,6 @@ public class Main{
         System.out.println("Subtraction : " + (5 - 3));
         System.out.println("Multiplication : " + (5 * 3));
         System.out.println("Division : " + ( 10 / 3));
-        System.out.println("Remainder" + (10 % 3))
+        System.out.println("Remainder" + (10 % 3));
     }
 }
